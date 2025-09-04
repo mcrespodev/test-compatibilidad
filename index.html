@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Test de compatibilidad — Dating Sim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="container py-4">
+        <div class="card shadow quiz-card">
+            <div class="card-body p-4">
+                <!-- Start Screen -->
+                <section id="screen-start" class="fade-enter">
+                    <h1 class="h3 mb-2">Test de compatibilidad — <span class="text-body-secondary">Dating Sim</span>
+                    </h1>
+                    <p class="text-secondary mb-4">Descubre con qué personaje tendrías más química. 8 preguntas,
+                        respuestas rápidas.</p>
+                    <button id="btn-start" class="btn btn-primary">Iniciar</button>
+                </section>
+
+                <!-- Quiz Screen -->
+                <section id="screen-quiz" class="d-none">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <div id="progress-text" class="small text-secondary">Pregunta 1/8</div>
+                        <div class="progress flex-grow-1 mx-3" role="progressbar" aria-label="Progreso del test">
+                            <div id="progress-bar" class="progress-bar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <h2 id="q-text" class="h5 mb-3"></h2>
+                    <div id="options" class="d-grid gap-2" role="group" aria-label="Opciones de la pregunta"></div>
+                    <div class="d-flex justify-content-end mt-3">
+                        <button id="btn-next" class="btn btn-outline-primary" disabled>Siguiente</button>
+                    </div>
+                </section>
+
+                <!-- Result Screen -->
+                <section id="screen-result" class="d-none">
+                    <div class="mb-2 text-secondary" id="result-sub"></div>
+
+                    <!-- Result card -->
+                    <div class="card border-0 shadow-sm mb-3" id="result-card">
+                        <div class="card-body d-flex flex-column flex-md-row align-items-center">
+                            <!-- Columna izquierda -->
+                            <div class="text-center me-md-4 mb-3 mb-md-0 flex-shrink-0" style="flex:0 0 25%;">
+                                <img id="result-img" src="" alt="Imagen personaje" class="rounded mb-2 shadow"
+                                    style="width:120px; height:160px; object-fit:cover;">
+                                <h2 id="result-title" class="h5 mt-2 mb-0"></h2>
+                            </div>
+                            <!-- Columna derecha -->
+                            <div class="flex-grow-1">
+                                <p id="result-text" class="mb-0"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Botón para colapsar -->
+                    <button class="btn btn-outline-secondary mb-2" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapseBars" aria-expanded="false" aria-controls="collapseBars">
+                        Ver porcentajes
+                    </button>
+
+                    <!-- Contenedor colapsable -->
+                    <div class="collapse" id="collapseBars">
+                        <div id="result-bars" class="mb-4"></div>
+                    </div>
+                    <div class="d-flex gap-2">
+                        <button id="btn-retry" class="btn btn-secondary">Volver a jugar</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

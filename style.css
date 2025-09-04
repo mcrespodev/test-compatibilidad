@@ -1,0 +1,162 @@
+:root { 
+  --accent:#7A3DB8;       /* Violeta base */
+  --accent-alt:#ff7aa2;   /* Rosa alterno */
+}
+
+body {
+  min-height:100svh;
+  display:grid;
+  place-items:center;
+  background: linear-gradient(135deg, #FFE1E9, #E2FEEA);
+  font-family: "Segoe UI", sans-serif;
+  color:#2b2b2b;
+}
+
+/* Tarjeta principal */
+.quiz-card {
+  max-width:720px;
+  width:clamp(320px, 92vw, 720px);
+  border-radius:1.5rem;
+  border:none;
+  box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Botones */
+.option-btn {
+  text-align:left;
+  white-space:normal;
+  border:2px solid var(--accent);
+  color:var(--accent);
+  transition:all .2s ease-in-out;
+}
+
+.option-btn:hover:not([disabled]),
+.option-btn:focus {
+  background:var(--accent);
+  color:#fff;
+}
+
+.option-btn[disabled] {
+  opacity:.75;
+  border-color: #7A3DB8 !important;
+  cursor:not-allowed;
+}
+
+/* Estado seleccionado, incluso si está disabled */
+.option-btn.selected,
+.option-btn.selected[disabled] {
+  background: #7A3DB8 !important;  /* violeta fuerte */
+  border-color: #7A3DB8 !important;
+  /* color: #fff !important; */
+  opacity:.75 !important;           /* evita el gris apagado */
+}
+
+/* Botones primarios */
+.btn-primary {
+  background:var(--accent);
+  border-color:var(--accent);
+}
+.btn-primary:hover,
+.btn-primary:focus {
+  background:var(--accent-alt);
+  border-color:var(--accent-alt);
+}
+
+/* Botones secundarios */
+.btn-secondary {
+  background:var(--accent-alt);
+  border-color:var(--accent-alt);
+}
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background:var(--accent);
+  border-color:var(--accent);
+}
+
+/* Barra de progreso */
+.progress-bar {
+  background:var(--accent);
+  transition:width .3s ease-in-out;
+}
+
+/* Efectos */
+.fade-enter {
+  animation:fade .25s ease-out both;
+}
+
+@keyframes fade {
+  from {opacity:.0; transform:translateY(6px)}
+  to {opacity:1; transform:none}
+}
+
+/* Pills */
+.pill {
+  border-radius:999px;
+  padding:.25rem .75rem;
+  font-size:.85rem;
+  background:var(--accent-alt) !important;
+  color:#fff !important;
+}
+
+#result-card {
+  border-radius: 1.25rem;
+  color:#2b2b2b; /* texto oscuro por defecto */
+}
+#result-card h2 {
+  font-weight:600;
+}
+
+#result-text {
+  text-align: justify;
+  line-height: 2.4;
+}
+
+/* Cuando la opción está seleccionada (Bootstrap le pone btn-secondary) */
+.option-btn.btn-secondary {
+  background-color: #7A3DB8 !important;  /* violeta fuerte */
+  border-color: #7A3DB8 !important;
+  color: #fff !important;
+  opacity: 1 !important;
+}
+
+/* Botones aún no seleccionados (outline) */
+.option-btn.btn-outline-secondary {
+  border-color: #7A3DB8;   /* violeta en vez de gris */
+  color: #7A3DB8;
+}
+
+/* Hover y focus en botones outline */
+.option-btn.btn-outline-secondary:hover,
+.option-btn.btn-outline-secondary:focus {
+  background-color: #7A3DB8;
+  border-color: #7A3DB8;
+  color: #fff;
+  box-shadow: 0 0 0 0.25rem rgba(122, 61, 184, 0.25); /* focus glow violeta */
+}
+
+/* Botón Siguiente (normal) */
+#btn-next {
+  border-color: #7A3DB8;      /* violeta fuerte */
+  color: #7A3DB8;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Hover y focus */
+#btn-next:hover,
+#btn-next:focus {
+  background-color: #7A3DB8;
+  border-color: #7A3DB8;
+  color: #fff;
+  box-shadow: 0 0 0 0.25rem rgba(122, 61, 184, 0.25);
+}
+
+/* Estado disabled */
+#btn-next:disabled {
+  border-color: #c9aee2; 
+  color: #c9aee2;
+  background: transparent;
+  opacity: 1; /* evita que se vea apagado en gris */
+  cursor: not-allowed;
+}
+
