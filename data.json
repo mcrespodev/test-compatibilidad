@@ -4,30 +4,35 @@
       "name": "Chanelle",
       "color": "#D6F5D6",
       "img": "img/chanelle.jpg",
+      "playlist": "https://open.spotify.com/playlist/3iw13IfsThyLEnpKtG4AKQ?si=88c273e183b641a2",
       "blurb": "Tu match perfecto es Chanelle. Con ella no existe la calma: cada instante se convierte en una aventura donde el aire se siente más ligero y el corazón late más fuerte. Su mirada es una promesa de que el mundo puede ser más grande si te atreves a seguirla. Es fuego y energía, y a su lado aprenderías a saltar sin miedo."
     },
     "moka": {
       "name": "Moka",
       "color": "#E6D6F5",
       "img": "img/moka.jpg",
+      "playlist": "https://open.spotify.com/playlist/72EU4ZGU2Wl8PuMedsY34p?si=f8f2cd3cc7ee4229",
       "blurb": "Tu match perfecto es Moka. Ella sería tu refugio en medio del caos: cálida, constante, con una ternura que se cuela hasta en los silencios. A su lado, el tiempo dejaría de correr, y descubrirías que no hay nada más poderoso que sentirse en paz entre sus brazos. Con ella, cada día se vuelve un recordatorio de lo que significa estar en casa."
     },
     "athena": {
       "name": "Athena",
       "color": "#D6E6F5",
       "img": "img/athena.jpg",
+      "playlist": "https://open.spotify.com/playlist/0c0QXgrII0y6zeEMp6zcJ3?si=e0e77881a85e4c15",
       "blurb": "Tu match perfecto es Athena. Imagina una vida donde cada momento puede transformarse en sorpresa: eso es lo que ella trae consigo. Con su creatividad y chispa, una tarde común se volvería inolvidable, un paseo se convertiría en historia. Ella es el giro inesperado que hace que quieras seguir leyendo tu propio destino."
     },
     "minju": {
       "name": "Minju",
       "color": "#FFF6D6",
       "img": "img/minju.jpg",
+      "playlist": "https://open.spotify.com/playlist/2wQKEuBz5BkzVIXd7YQ0Fl?si=328c5f2cf7384167",
       "blurb": "Tu match perfecto es Minju. Es la calma después de la tormenta, el consejo firme que no sabías que necesitabas, y la risa sutil que aparece justo cuando creías que todo estaba perdido. Estar con ella sería descubrir que la seguridad no es aburrida, sino un bálsamo que te permite ser tú mismo sin miedo. Minju es la certeza tranquila de que todo va a estar bien."
     },
     "wonhee": {
       "name": "Wonhee",
       "color": "#FFD6E6",
       "img": "img/wonhee.jpg",
+      "playlist": "https://open.spotify.com/playlist/4sH6fjJKTQbGM70gZ77XCm?si=d2e4a96999ba4f2f",
       "blurb": "Tu match perfecto es Wonhee. Su risa es contagio puro, su alegría ilumina incluso los días grises. Con ella, lo cotidiano se tiñe de colores brillantes y cada instante se siente ligero, como si el mundo entero quisiera bailar contigo. Es chispa y ternura al mismo tiempo: el tipo de luz que nunca querrías perder."
     }
   },

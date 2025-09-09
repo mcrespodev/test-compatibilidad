@@ -128,6 +128,7 @@ function showResult() {
   $("#result-title").textContent = c.name;
   $("#result-img").src = c.img;
   $("#result-text").textContent = c.blurb;
+  document.getElementById("spotifyLink").href = c.playlist;
 
   // Cambiar color de fondo de la card
   $("#result-card").style.background = c.color;
